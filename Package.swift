@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "GMBaiduAdapter",
             url: "\(mainURL)/CSJMBaiduAdapter/10.060.0/CSJMBaiduAdapter.zip",
-            checksum: "f062242fb474849ecf867487d9eb3de1cbdfab38e82dad60c2d085f68343e157"
+            checksum: "8a0ae40044f624454c24854ed30d8ec062af2b1c71de44fb77b6373557bd8190"
         ),
         .testTarget(
             name: "GMBaiduAdapterTests",
